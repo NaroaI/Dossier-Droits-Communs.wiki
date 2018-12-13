@@ -10,7 +10,7 @@ Le lieu de la demande ne dépend pas du domicile. Vous pouvez vous rendre à n'i
 
 Attention :le service peut exiger que le dépôt du dossier se fasse uniquement sur rendez-vous.
 
-*** b.Documents nécessaires
+*** b. Documents nécessaires
 
 Une photo d'identité récente et conforme aux normes
 
@@ -22,7 +22,7 @@ Acte de naissance (copie intégrale ou extrait avec filiation) de moins de 3 moi
 
 Attention:  Pour un renouvellement vous aurez besoin d’une photocopie de l’ancienne carte nationale d’identité!
 
-*** c.Démarche en ligne
+*** c. Démarche en ligne
 Aller sur le site “https://ants.gouv.fr/”, puis appuyez sur “Mon Espace” en haut à droite:
 
 Vous créez un compte ou vous vous enregistrez :
@@ -45,12 +45,12 @@ Le guichet récupérera vos données grâce au numéro de pré-demande, vérifie
 Lorsque vous aurez le numéro de suivi de votre demande vous pourrez suivre son état sur le site en allant dans mon espace, puis en cliquant « mon espace identité » fluoté dans le carré « mon espace identité ».
 Vous aurez donc accès au démarches en cours où vous pourrez consulter votre demande.
 
-*** d.Retrait de la carte
+*** d. Retrait de la carte
 La carte doit être retirée par le demandeur au lieu du dépôt du dossier.
 
 Elle doit être retirée dans un délai de 3 mois suivant sa mise à disposition. Passé ce délai, la nouvelle carte est détruite.
 
-*** e.Durée de validité
+*** e. Durée de validité
 15 ans
 
 Pour aller plus loin, voici le lien vers une vidéo tutorielle des démarches à suivre:
@@ -69,13 +69,13 @@ A     Paris,     il faut déposer sa demande dans un  site de recueil des cartes
      
 A     l'étranger,     les ressortissants français doivent s'adresser au     consulat  
    .     
-*** a.Qui peut demander un passeport?
+*** a. Qui peut demander un passeport?
 Le demandeur doit être de nationalité française. Il doit déposer sa demande en personne, il n'est pas possible d'effectuer cette démarche par mandat ou par correspondance.
 
-*** b.Quelle est la durée de validité d'un passeport ?    
+*** b. Quelle est la durée de validité d'un passeport ?    
 Pour     les personnes majeures : 10 ans         
 
-*** c.Le passeport ordinaire biométrique
+*** c. Le passeport ordinaire biométrique
 En complément des données contenues dans la puce, l’image numérisée des deux empreintes digitales est désormais stockée dans ce support.
 La réalisation de ce passeport nécessite l’utilisation de dispositifs de recueil permettant:
 
@@ -85,7 +85,7 @@ la prise d’empreintes
 
 éventuellement la prise en direct de la photo (pour les consulats et ambassades)
 
-*** e.Documents nécessaires
+*** e. Documents nécessaires
 Si carte d’identité:
 
 Votre carte d'identité : original + photocopie
@@ -112,7 +112,7 @@ Acte de naissance (copie intégrale ou extrait avec filiation) de moins de 3 moi
 (sauf si le lieu de naissance est une ville dont l'état civil est dématérialisé ) ou pour une naissance à l'étranger)
 + Justificatif de nationalité française si l'acte de naissance ne suffit pas à prouver la nationalité : original + photocopie
 
-*** f.Démarche en ligne
+*** f. Démarche en ligne
     Aller sur le site “https://ants.gouv.fr/”, puis appuyez sur “Mon Espace” en haut à droite. Vous créez un compte ou vous vous enregistrez.
 
 Si vous créez un compte, n’oubliez pas de gardez vos identifiants et votre mot de passe quelque part de sorte à ne pas les oublier.
@@ -143,16 +143,7 @@ La demande peut être faite par courrier, en indiquant les nom, prénoms et date
 
 Directement auprès de la mairie, munie de votre pièce d'identité.
 
-Ou en ligne:
-
-
-
-
-
-
-
-
-
+Ou en ligne.
 
 Certaines grandes villes ont mit en place leurs propres démarches en ligne dans ce cas vous êtes redirigé vers le site de la ville.
 
