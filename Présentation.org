@@ -1,0 +1,49 @@
+** Introduction
+Dans le cadre d’un diagnostic de territoire nous avons constaté que, face aux barrières administratives et au flou des démarches à faire, la création d’un outil qui permettra de recenser les différents droits communs serait pertinent. Ainsi, nous avons défini plusieurs objectifs:
+
+Créer un document rassemblant tous les droits communs lié à la situation de grande précarité des personnes que le CCAS accueil. En effet, regrouper tous ces donnés serait un gain de temps qui permettrait de répondre aux besoins des professionnels en facilitant l’accès aux droits communs et donc fluidifier l’accompagnement proposé.
+
+    Dans un second temps, notre objectif est de mettre ce support dans un cloud ce qui permettra aux travailleurs sociaux de pouvoir le consulter directement avec un accès internet. Pour ce le nous voulons créer un espace adapté à l’outil, ergonomique et fluide pour le rendre le plus accessible possible. Nous voulons limiter l’accès par des identifiants et des mots de passes. En effet, ce support étant un outil de travail, les utilisateurs devront le modifier avec précaution et il ne devra pas être partagé avec quiconque. C’est pour ces raisons que nous aurions besoins d’un réseau plus sécurisé et adapté que le drive pour diffuser ce recueil.
+
+    Enfin, nous voudrions mettre ce documents des travailleurs sociaux. Pour cela, nous pensons faire un tutoriel expliquant comment l’outil marchera et comment ils pourront l’utiliser. Les personnes pouvant le modifier seront munis de code et de droits d’accès pour éviter les dérives. Mais nous voulons également inviter ces professionnels à modifier celui-ci pour le mettre à jour et éviter l’obsolescence du produit.
+
+** Présentation
+Comment ce guide a-t-il été initié ?
+
+Ce document a été initié par une collaboration entre le CHRS Antipoul et des étudiants du centre de formation IFRASS. La réalisation de ce guide s’est appuyée sur un diagnostic de territoire. Les recherches, les entretiens et un rassemblement de donnés commencé en octobre 2017.
+Nous avons effectué des recherches, des entretiens et des partenariats afin de compléter les données existantes.
+
+
+Comment ce guide a-t-il été conçu ?
+
+Nous avons ensuite rassemblé les résultats de nos travaux pour construire un dossier de manière à obtenir un outil complet et opérationnel. Y sont recensés les droits communs et les démarches pour y avoir accès.
+Le dossier est organisé en sous parties selon le thème besoin.
+Par conséquent cet outil se veut évolutif et à compléter au fur et à mesure par le savoir de chacun.
+
+
+A qui s’adresse ce guide ?
+
+Ce guide s’adresse aux professionnels du CCAS afin de fluidifier l'accompagnement proposé.
+
+
+Pourquoi utiliser ce guide ?
+
+- Optimiser l’accompagnement
+- Accompagner les porteurs de projets dans la consécration de leurs actions
+- Partager son savoir
+- S’entraider entre professionnel
+
+** Préambule 
+Définition droit commun:
+
+    En droit romain, le droit commun était appelé le droit naturel (s’appliquant à toute l’humanité) en opposition au droit civil qui ne s’appliquait qu’à une cité particulière.
+
+    Dans l'ancien droit, il correspondait aux coutumes propre à chaque région, c’est à dire le droit coutumier le plus largement utilisé.
+
+    Lors de la création du Code Civil en 1804, le droit commun y est quasiment assimilé. Il pose les principes et règles essentiels du système juridique.
+
+
+    « Le droit commun correspond aux politiques sectorielles (santé, développement économique, éducation, urbanisme, etc.) qui s’appliquent sur l’ensemble d’un territoire sans distinction entre les quartiers. Ces politiques de droit commun relèvent des compétences de l’Etat et de tous les niveaux de collectivités locales : Région, Département, Intercommunalité, Commune. On peut donc parler « des droits communs ». »
+
+    Une juridiction de droit commun statue sur tous les types de litiges, dans toutes les matières, sauf lorsqu’une compétence spéciale est attribuée à une juridiction. C’est à dire que, sauf cas spécifique, le droit commun sera appliqué.
+
