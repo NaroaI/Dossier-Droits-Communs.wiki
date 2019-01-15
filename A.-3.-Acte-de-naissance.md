@@ -1,6 +1,3 @@
-<h2><em>3. Act de naissance</em></h2>
-
-
 La demande se fait à la mairie de naissance.
 
 
