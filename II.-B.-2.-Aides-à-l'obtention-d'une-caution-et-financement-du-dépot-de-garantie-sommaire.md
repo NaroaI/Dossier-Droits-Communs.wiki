@@ -1,5 +1,3 @@
-<h2><em>2. Aides à l'obtention d'une caution et financement du dépôt de garantie</em></h2>
-
 <ol>
 
 <li><strong>Avance loca-pass</strong>
