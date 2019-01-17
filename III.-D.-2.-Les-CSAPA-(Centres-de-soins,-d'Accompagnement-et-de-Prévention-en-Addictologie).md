@@ -1,5 +1,3 @@
-<h2><<h2><em>2. Les CSAPA (Centres de soins, d'Accompagnement et de Prévention en Addictologie)</em></h2>
-
 <p>
 Toute personne en difficulté avec une drogue illicite ou licite (ou son entourage) peut être accueillie gratuitement et de façon anonyme dans un CSAPA. Elle peut même parfois y être hébergée.
 </p>
