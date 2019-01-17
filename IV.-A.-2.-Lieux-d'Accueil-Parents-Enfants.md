@@ -1,6 +1,3 @@
-<h2><em>2. Lieux d'Accueil Parents Enfants</em></h2>
-
-
 <p>
 Les Lieux d'Accueil Parents Enfants sont des espaces de soutien à la fonction des parents, de rencontre et de jeux pour les enfants de 0 à 6 ans accompagnés de leurs parents. Les temps d'accueil permettent à l'enfant de partager avec d'autres enfants, de découvrir la vie en collectivité et ses règles.
 </p>
