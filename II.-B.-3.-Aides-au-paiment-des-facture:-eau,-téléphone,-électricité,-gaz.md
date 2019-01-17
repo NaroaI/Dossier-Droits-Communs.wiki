@@ -1,6 +1,3 @@
-<h2><em>3. Aides au paiement des factures : eau, téléphone, électricité, gaz</em></h2>
-
-
 <p>
 Une aide peut être attribuée pour alléger le montant des factures d'eau, de téléphone, d'électricité et de gaz notamment en cas de revenus modestes.
 </p>
