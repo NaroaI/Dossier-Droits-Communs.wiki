@@ -1,6 +1,3 @@
-<h1><strong>A. Location immobilière</strong></h1>
-
-
 <h2><em>1.Candidat locataire</em></h2>
 
 <ol>
