@@ -6,4 +6,3 @@
 
 <h3><strong>b.  	Démarche en ligne</strong></h3>
 
-<balise id="ancre"> Ici c'est Paris </balise>
