@@ -6,4 +6,4 @@
 
 <h3><strong>b.  	Démarche en ligne</strong></h3>
 
-<a href="file:///lecteur:/répertoire/index.html"> ici c'est Paris </a>
+<balise id="ancre"> Ici c'est Paris </balise>
