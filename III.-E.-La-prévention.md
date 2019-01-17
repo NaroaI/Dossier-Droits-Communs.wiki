@@ -1,3 +1,13 @@
+<h2><em>1. La sexualité: Prévention et dépistage</em></h2>
+
+
+<h2><em>2. La vaccination</em></h2>
+
+
+<h2><em>3. Le Centre de Lutte Anti-Tuberculeuse de la Haute-Garonne</em></h2>
+
+<ul>
+
 <h6>
     <strong>Numéros utiles:</strong></h6>
 <ul>
