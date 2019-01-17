@@ -7,4 +7,3 @@
 <h3><strong>b.  	Démarche en ligne</strong></h3>
 
 
-<a href="url/nom_du_fichier.html#ancre"> 1.Carte d'identité 
