@@ -1,5 +1,3 @@
-<h2><em>1. Allocations logement</em></h2>
-
 <ol>
 
 <li><strong>Aide personnalisée (APL)</strong>
