@@ -1,6 +1,3 @@
-<h1><strong>B. Aides financières</strong></h1>
-
-
 <h2><em>1. Allocations logement</em></h2>
 
 <ol>
