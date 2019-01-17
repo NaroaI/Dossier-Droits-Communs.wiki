@@ -274,4 +274,3 @@ Le permis français qui est remis n'est pas un<a href="https://www.service-publi
 </p>
 <h1></h1>
 
-<a href="#ancre"> I. A. 2. Passeport </a>
