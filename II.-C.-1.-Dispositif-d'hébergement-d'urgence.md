@@ -1,9 +1,3 @@
-<h1><strong>C. Hébergement</strong></h1>
-
-
-<h2><em>1. Dispositif d'hébergement d'urgence</em></h2>
-
-
 <p>
 Le représentant de l'État dans le département (Préfet) est garant du respect du droit à l'hébergement d'urgence dans le cadre du dispositif de veille sociale.
 </p>
