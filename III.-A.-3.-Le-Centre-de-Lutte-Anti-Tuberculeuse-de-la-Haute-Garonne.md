@@ -1,5 +1,3 @@
-<h2><em>3. Le Centre de Lutte Anti-Tuberculeuse de la Haute-Garonne</em></h2>
-
 <p>
 Adresse 15, rue de Varsovie, 31027 Toulouse. 1er sous-sol.  Métro Saint Cyprien.
 </p>
