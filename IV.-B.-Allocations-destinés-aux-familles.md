@@ -1,14 +1,11 @@
-<h1>B. Allocations destinés aux familles</h1>
-
-
 <h2>
         1. Allocations versées à partir du 1er enfant</h2>
 
 
-<h1>a. 	Prime à la naissance</h1>
+<h3>a. 	Prime à la naissance</h1>
 
 
-<h1>b. 	Allocation de base après la naissance</h1>
+<h3>b. 	Allocation de base après la naissance</h1>
 
 
 <h2>
