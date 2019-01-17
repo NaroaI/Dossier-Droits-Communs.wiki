@@ -1,7 +1,7 @@
 <h3><strong>a. Dossier d'inscription au permis de conduire</strong></h3>
 
 
-<h2>Votre dossier doit comprendre :</h2>
+Votre dossier doit comprendre :
 
 <ul>
 
