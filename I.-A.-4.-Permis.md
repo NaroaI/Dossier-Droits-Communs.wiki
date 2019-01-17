@@ -14,29 +14,28 @@
 <h3><strong>b. Démarche en ligne</strong></h3>
 
 
-<h2>Aller sur le site "<a href="https://ants.gouv.fr/">https://ants.gouv.fr/</a>", puis appuyez sur "Mon Espace" en haut à droite.</h2>
+Aller sur le site "<a href="https://ants.gouv.fr/">https://ants.gouv.fr/</a>", puis appuyez sur "Mon Espace" en haut à droite.
 
 
-<h2>Vous créez un compte ou vous vous enregistrez .</h2>
+Vous créez un compte ou vous vous enregistrez .
 
 
-<h2>Si vous créez un compte, n'oubliez pas de gardez vos identifiants et votre mot de passe quelque part de sorte à ne pas les oublier.</h2>
+Si vous créez un compte, n'oubliez pas de gardez vos identifiants et votre mot de passe quelque part de sorte à ne pas les oublier.
 
 
-<h2>	Cependant si vous les perdez vous pourrez les récupérer via votre adresse mail en cliquant sur « identifiant oublié » ou « mot de passe oublié ».</h2>
+Cependant si vous les perdez vous pourrez les récupérer via votre adresse mail en cliquant sur « identifiant oublié » ou « mot de passe oublié ».
 
 
-<h2>Vous accédez ainsi aux démarches à faire .</h2>
+Vous accédez ainsi aux démarches à faire .
+
+Descendez vers la partie « mon espace conducteur », puis appuyez sur « demander un permis de conduire » .
 
 
-<h2>Descendez vers la partie « mon espace conducteur », puis appuyez sur « demander un permis de conduire » .</h2>
+Vous remplissez les informations demandés .
 
 
-<h2>Vous remplissez les informations demandés .</h2>
+Vous remplissez ensuite les informations demandés.
 
 
-<h2>Vous remplissez ensuite les informations demandés.</h2>
-
-
-<h2>Vous pourrez ensuite suivre l'avancement de votre dossier dans la partie "mon espace conducteur".</h2>
+Vous pourrez ensuite suivre l'avancement de votre dossier dans la partie "mon espace conducteur".
 
