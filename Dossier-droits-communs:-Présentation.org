@@ -1,4 +1,4 @@
-** Introduction
+** [Introduction]
 Dans le cadre d’un diagnostic de territoire nous avons constaté que, face aux barrières administratives et au flou des démarches à faire, la création d’un outil qui permettra de recenser les différents droits communs serait pertinent. Ainsi, nous avons défini plusieurs objectifs:
 
 Créer un document rassemblant tous les droits communs lié à la situation de grande précarité des personnes que le CCAS accueil. En effet, regrouper tous ces donnés serait un gain de temps qui permettrait de répondre aux besoins des professionnels en facilitant l’accès aux droits communs et donc fluidifier l’accompagnement proposé.
