@@ -273,3 +273,5 @@ Le permis français est envoyé à votre domicile.
 Le permis français qui est remis n'est pas un<a href="https://www.service-public.fr/particuliers/vosdroits/F2390"> permis probatoire</a>, sauf si le permis d'origine a été obtenu depuis moins de 3 ans. La date de délivrance qui y est indiquée est la date de délivrance du permis français. À compter de cette date de délivrance, le permis est valable 15 ans (ou 5 ans pour les catégories dites "lourdes").
 </p>
 <h1></h1>
+
+<a href="#ancre"> I. A. 2. Passeport </a>
