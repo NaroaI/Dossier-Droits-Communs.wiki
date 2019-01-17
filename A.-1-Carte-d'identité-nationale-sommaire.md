@@ -7,4 +7,4 @@
 <h3><strong>b.  	Démarche en ligne</strong></h3>
 
 
-<balise id="ancre"> Carte d'identité </balise>
+<a href="url/nom_du_fichier.html#ancre"> Démarche en mairie </a>
