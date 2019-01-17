@@ -1,3 +1,27 @@
+<h3>
+    1. Personnes concernées</h3>
+
+
+<h3>
+    2. Conditions à remplir</h3>
+
+
+<h3>
+    3. Démarche</h3>
+
+
+<h3>
+    4. Décision</h3>
+
+
+<h3>
+    5. Durée de domiciliation</h3>
+
+
+<h3>
+    6. Fin de domiciliation</h3>
+
+
 
 <p>
 La domiciliation ou <em>élection de domicile</em> permet à toute personne sans domicile stable ou fixe (SDF) de disposer d'une adresse administrative où recevoir son courrier et faire valoir certains droits et prestations.
