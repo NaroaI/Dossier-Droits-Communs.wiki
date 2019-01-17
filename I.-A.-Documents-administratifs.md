@@ -54,4 +54,13 @@
 
 <h3><strong>e. 	 Remise du permis français</strong></h3>
 
+<h1>
+    <strong>B.Casier judiciaire N°3</strong></h1>
+
+
+<h1>C. Situation administrative des étrangers</h1>
+
+
+<h1>D. Domiciliation postale</h1>
+
 
